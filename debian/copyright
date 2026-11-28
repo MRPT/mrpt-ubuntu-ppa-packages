@@ -109,9 +109,6 @@ License: WXwindows
 Files: modules/mrpt_system/src/md5.cpp
 Copyright: 1991-1992, RSA Data Security, Inc
          2009, Frank Thilo <thilo@unix-ag.org>
-License: public-domain-misc-fixed
-  Public domain font.  Share and enjoy.
-
 License: rsa-license
 
 Files: 3rdparty/rplidar_sdk/*
@@ -1255,6 +1252,9 @@ License: public-domain-stb
   This software is in the public domain. Where that dedication is not
   recognized, you are granted a perpetual, irrevocable license to copy,
   distribute, and modify this file as you see fit.
+
+License: public-domain-misc-fixed
+  Public domain font.  Share and enjoy.
 
 License: rsa-license
   License to copy and use this software is granted provided that it
