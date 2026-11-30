@@ -84,7 +84,7 @@ matches nothing, so these branches cannot build any tag older than 3.3.0
   the bundled `exprtk.hpp`, which *is* present here — `make_release.sh` ships
   it as an ordinary tracked file, and only Debian's `+ds` repack strips it.
   `resolute` keeps the build-dep and is otherwise the salsa tree verbatim.
-- **noble skips the `mrpt_opengl`/`mrpt_gui` tests on s390x** (`debian/rules`,
+- **noble skips the `mrpt_opengl`/`mrpt_gui`/`mrpt_imgui` tests on s390x** (`debian/rules`,
   `TEST_SKIP_PKGS`): offscreen GL rendering hangs with its Mesa there.
 - `libmrpt-imgui-vendor-dev` (the *static* `mrpt_imgui_vendor` archive,
   headers and CMake config; static by design, as Dear ImGui has no SOVERSION
