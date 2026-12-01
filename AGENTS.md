@@ -7,7 +7,7 @@ actual MRPT source is pulled from github.com/MRPT/mrpt at build time.
 ## Status (2026-09): MRPT 3.x packaging ported, publish cutover pending
 
 `noble` and `resolute` now carry MRPT 3.x packaging (colcon build,
-`libmrpt-*3.7` binary packages, matching the 3.7.0 release). The
+`libmrpt-*3.8` binary packages, matching the 3.8.0 release). The
 previous MRPT 2.x state of each is preserved verbatim on `noble-mrpt2.x` /
 `resolute-mrpt2.x`. `jammy` is
 untouched and stays 2.x: MRPT 3.x targets **Ubuntu 24.04 (noble) and 26.04
