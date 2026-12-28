@@ -83,7 +83,10 @@ matches nothing, so these branches cannot build any tag older than 3.3.0
   such package (26.04 does). `modules/mrpt_expr/CMakeLists.txt` falls back to
   the bundled `exprtk.hpp`, which *is* present here — `make_release.sh` ships
   it as an ordinary tracked file, and only Debian's `+ds` repack strips it.
-  `resolute` keeps the build-dep and is otherwise the salsa tree verbatim.
+  `resolute` keeps the build-dep.
+- **noble and resolute build with `libwxgtk3.2-dev`**: neither has wxWidgets
+  3.4, which salsa uses. This is the only delta of `resolute` (also in
+  `debian/scripts/gen-packaging.py` and the `debian/changelog` entry).
 - **noble skips the `mrpt_opengl`/`mrpt_gui`/`mrpt_imgui` tests on s390x** (`debian/rules`,
   `TEST_SKIP_PKGS`): offscreen GL rendering hangs with its Mesa there.
 - `libmrpt-imgui-vendor-dev` (the *static* `mrpt_imgui_vendor` archive,
