@@ -7,7 +7,7 @@ actual MRPT source is pulled from github.com/MRPT/mrpt at build time.
 ## Status (2026-09): MRPT 3.x packaging ported, publish cutover pending
 
 `noble` and `resolute` now carry MRPT 3.x packaging (colcon build,
-`libmrpt-*3.8` binary packages, matching the 3.8.0 release). The
+`libmrpt-*3.9` binary packages, matching the 3.9.0 release). The
 previous MRPT 2.x state of each is preserved verbatim on `noble-mrpt2.x` /
 `resolute-mrpt2.x`. `jammy` is
 untouched and stays 2.x: MRPT 3.x targets **Ubuntu 24.04 (noble) and 26.04
@@ -135,7 +135,8 @@ pointing at github.com/MRPT/mrpt.git:
    lives in the MRPT source repo itself — see the working copy at
    `~/code/mrpt-salsa/packaging/make_release.sh` for what it does: reads the
    version from `modules/mrpt_common/package.xml`, optionally appends a
-   snapshot suffix `-s`, sets `SOURCE_DATE_EPOCH`).
+   snapshot suffix `-s`, sets `SOURCE_DATE_EPOCH`). With `-s` it skips the
+   LaTeX guides (not shipped in the packages), so the server needs no TeX.
 3. Restores `main`, extracts the tarball, symlinks it to a `.orig.tar.gz`.
 4. Grafts in `debian/` from `origin/<distro>` (this repo) into the extracted
    tree, bumps `debian/changelog` with `debchange`, and runs
