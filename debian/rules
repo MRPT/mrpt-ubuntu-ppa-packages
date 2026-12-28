@@ -14,6 +14,13 @@ include /usr/share/dpkg/architecture.mk
 # pass. Re-enable once this GCC/binutils LTO bug is understood/fixed.
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
+# The i386 baseline includes SSE2 since trixie, but GCC still defaults to the
+# x87 FPU there, whose excess precision breaks exact floating-point comparisons.
+ifeq ($(DEB_HOST_ARCH),i386)
+export DEB_CFLAGS_MAINT_APPEND = -msse2 -mfpmath=sse
+export DEB_CXXFLAGS_MAINT_APPEND = -msse2 -mfpmath=sse
+endif
+
 # Export CFLAGS/CXXFLAGS/LDFLAGS so colcon's per-package cmake picks them up
 # from the environment at configure time (CMake initializes its flags from
 # these environment variables):
